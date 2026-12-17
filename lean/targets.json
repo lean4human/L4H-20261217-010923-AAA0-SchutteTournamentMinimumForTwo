@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010923-AAA0-SchutteTournamentMinimumForTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "745ffa1cc746ac59a75252b432dd3d83f2412acc9555ad0be393123621940026",
+      "source": {
+        "revision": "1caf13e60bc9ea7ae08ac7f360e501172a30a544",
+        "path": "README.md",
+        "sha256": "5d1109b3a4017444b71f35f556a823654d46418d7d9c5fe12e55cc2a47f22804",
+        "authors": [
+          "Schütte",
+          "Paul Erdős"
+        ],
+        "locator": "Section 1, pp. 220–221, the two-town question, the cyclic construction, and lower bound (1) proved in Sections 2–3",
+        "prior_credit": "Schütte observed the minimum, as credited by Erdős in 1982. Erdős published the order-seven construction and the matching lower bound in 1963."
+      },
+      "reading": {
+        "en": {
+          "statement": "The smallest order of a tournament in which every set of $2$ vertices has a common external dominator is $7$. Order $7$ is attained and every admissible order is at least $7$.",
+          "title": "Minimum order in Schütte’s tournament problem for pairs",
+          "value": "The target certifies an attaining tournament and excludes every smaller order."
+        },
+        "zh": {
+          "statement": "若要求每个含 $2$ 个顶点的集合都有同一个集合外顶点支配其中各点，则满足这一要求的竞赛图最小阶为 $7$。存在一个 $7$ 阶例子，且每个可行阶数都至少为 $7$。",
+          "title": "Schütte 竞赛图问题的两点集情形最小阶",
+          "value": "目标同时验证达到该阶数的竞赛图存在，并排除所有更小阶数。"
+        }
+      }
+    }
+  }
 }
